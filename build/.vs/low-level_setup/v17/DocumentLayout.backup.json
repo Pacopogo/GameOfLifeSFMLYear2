@@ -6,15 +6,21 @@
       "AbsoluteMoniker": "D:0:0:{02A9B633-23C1-3614-BCCB-37B939B11F0B}|src\\low-level_setup.vcxproj|E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife\\src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{02A9B633-23C1-3614-BCCB-37B939B11F0B}|src\\low-level_setup.vcxproj|E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife\\src\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{02A9B633-23C1-3614-BCCB-37B939B11F0B}|src\\low-level_setup.vcxproj|E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife_GIT\\GameOfLifeSFMLYear2\\build\\src\\GameOfLife.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{02A9B633-23C1-3614-BCCB-37B939B11F0B}|src\\low-level_setup.vcxproj|solutionrelative:src\\GameOfLife.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{02A9B633-23C1-3614-BCCB-37B939B11F0B}|src\\low-level_setup.vcxproj|E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife\\src\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{02A9B633-23C1-3614-BCCB-37B939B11F0B}|src\\low-level_setup.vcxproj|E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife_GIT\\GameOfLifeSFMLYear2\\build\\src\\GameOfLife.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{02A9B633-23C1-3614-BCCB-37B939B11F0B}|src\\low-level_setup.vcxproj|solutionrelative:src\\GameOfLife.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9B633-23C1-3614-BCCB-37B939B11F0B}|src\\low-level_setup.vcxproj|C:\\PROGRAM FILES (X86)\\WINDOWS KITS\\10\\INCLUDE\\10.0.26100.0\\UCRT\\CORECRT.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9B633-23C1-3614-BCCB-37B939B11F0B}|src\\low-level_setup.vcxproj|C:\\PROGRAM FILES (X86)\\WINDOWS KITS\\10\\INCLUDE\\10.0.26100.0\\UCRT\\CORECRT_WSTDIO.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,11 +30,31 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
+              "Title": "corecrt_wstdio.h",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\corecrt_wstdio.h",
+              "ToolTip": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\corecrt_wstdio.h",
+              "ViewState": "AgIAABIBAAAAAAAAAAAnwB0BAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-29T20:35:00.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "corecrt.h",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\corecrt.h",
+              "ToolTip": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\corecrt.h",
+              "ViewState": "AgIAAG0BAAAAAAAAAAAnwHsBAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-29T20:34:58.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "CMakeLists.txt",
               "DocumentMoniker": "E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife\\src\\CMakeLists.txt",
               "RelativeDocumentMoniker": "..\\..\\..\\GameOfLife\\src\\CMakeLists.txt",
@@ -36,21 +62,19 @@
               "RelativeToolTip": "..\\..\\..\\GameOfLife\\src\\CMakeLists.txt",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2025-10-29T19:21:36.386Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-29T19:21:36.386Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "GameOfLife.cpp",
               "DocumentMoniker": "E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife_GIT\\GameOfLifeSFMLYear2\\build\\src\\GameOfLife.cpp",
               "RelativeDocumentMoniker": "src\\GameOfLife.cpp",
               "ToolTip": "E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife_GIT\\GameOfLifeSFMLYear2\\build\\src\\GameOfLife.cpp",
               "RelativeToolTip": "src\\GameOfLife.cpp",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-10-29T19:21:34.352Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-29T19:21:34.352Z"
             },
             {
               "$type": "Document",
@@ -60,10 +84,9 @@
               "RelativeDocumentMoniker": "src\\GameOfLife.h",
               "ToolTip": "E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife_GIT\\GameOfLifeSFMLYear2\\build\\src\\GameOfLife.h",
               "RelativeToolTip": "src\\GameOfLife.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-10-29T19:15:44.418Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-29T19:15:44.418Z"
             },
             {
               "$type": "Document",
@@ -73,7 +96,7 @@
               "RelativeDocumentMoniker": "..\\..\\..\\GameOfLife\\src\\main.cpp",
               "ToolTip": "E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife\\src\\main.cpp",
               "RelativeToolTip": "..\\..\\..\\GameOfLife\\src\\main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA6wA4AAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-10-29T19:09:44.167Z",
               "EditorCaption": ""

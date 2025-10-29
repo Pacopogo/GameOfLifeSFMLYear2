@@ -6,9 +6,6 @@
       "AbsoluteMoniker": "D:0:0:{02A9B633-23C1-3614-BCCB-37B939B11F0B}|src\\low-level_setup.vcxproj|E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife\\src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{02A9B633-23C1-3614-BCCB-37B939B11F0B}|src\\low-level_setup.vcxproj|E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife\\src\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{02A9B633-23C1-3614-BCCB-37B939B11F0B}|src\\low-level_setup.vcxproj|E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife_GIT\\GameOfLifeSFMLYear2\\build\\src\\GameOfLife.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{02A9B633-23C1-3614-BCCB-37B939B11F0B}|src\\low-level_setup.vcxproj|solutionrelative:src\\GameOfLife.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
@@ -24,43 +21,33 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "CMakeLists.txt",
-              "DocumentMoniker": "E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife\\src\\CMakeLists.txt",
-              "RelativeDocumentMoniker": "..\\..\\..\\GameOfLife\\src\\CMakeLists.txt",
-              "ToolTip": "E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife\\src\\CMakeLists.txt",
-              "RelativeToolTip": "..\\..\\..\\GameOfLife\\src\\CMakeLists.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2025-10-29T19:21:36.386Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "GameOfLife.cpp",
               "DocumentMoniker": "E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife_GIT\\GameOfLifeSFMLYear2\\build\\src\\GameOfLife.cpp",
               "RelativeDocumentMoniker": "src\\GameOfLife.cpp",
               "ToolTip": "E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife_GIT\\GameOfLifeSFMLYear2\\build\\src\\GameOfLife.cpp",
               "RelativeToolTip": "src\\GameOfLife.cpp",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-10-29T19:21:34.352Z"
+              "WhenOpened": "2025-10-29T19:21:34.352Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "GameOfLife.h",
               "DocumentMoniker": "E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife_GIT\\GameOfLifeSFMLYear2\\build\\src\\GameOfLife.h",
               "RelativeDocumentMoniker": "src\\GameOfLife.h",
               "ToolTip": "E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife_GIT\\GameOfLifeSFMLYear2\\build\\src\\GameOfLife.h",
               "RelativeToolTip": "src\\GameOfLife.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-10-29T19:15:44.418Z"
+              "WhenOpened": "2025-10-29T19:15:44.418Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -70,7 +57,7 @@
               "RelativeDocumentMoniker": "..\\..\\..\\GameOfLife\\src\\main.cpp",
               "ToolTip": "E:\\School 2025-2026\\LowLevelDevelopment\\GameOfLife\\src\\main.cpp",
               "RelativeToolTip": "..\\..\\..\\GameOfLife\\src\\main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAABBAAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAAA1wAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-10-29T19:09:44.167Z",
               "EditorCaption": ""
